@@ -1,4 +1,0 @@
-interface:
-  display_name: "墨墨的网文起点分析"
-  short_description: "用人物处境检验类型卖点，指导大纲、情节、网文正文与修订"
-  default_prompt: "用 $momo-webnovel-analysis 检查这段小说，让主角的选择和情节回报更清楚。"
